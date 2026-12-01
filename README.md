@@ -1,40 +1,39 @@
-# Montestory AI Android App
+# Montestory AI Mobile Client
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android" alt="Platform Android"/>
-  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin" alt="Language Kotlin"/>
-  <img src="https://img.shields.io/badge/AI-Gemini_API-4285F4?style=for-the-badge&logo=google-gemini" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/Framework-React_Native_%26_Expo-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native and Expo"/>
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Backend-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/AI-Gemini_API-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini API"/>
 </p>
 
-This repository contains the public source code for the **Montestory AI Android App**, a tool that allows users to create personalized, animated story videos directly from their mobile devices.
+This repository contains the public mobile client showcase for the **Montestory AI Creative Suite**, built with **React Native**, **Expo**, and **TypeScript** (`App.mobile.tsx`, `app.json`) to create personalized, animated story experiences from mobile devices.
 
 ---
 
-## 🏛️ Project Context
+## Project Context
 
-This application is the public-facing mobile client of the larger **Montestory** ecosystem, developed by **[ai-Apps-Studio](https://github.com/ai-Apps-Studio)**.
+This mobile client is part of the **Montestory** multimodal generative AI showcase under **[AI Apps Studio](https://github.com/ai-Apps-Studio)**, the applied AI R&D lab of **Ioan Ciprian Popa** ([`@ai-Apps-coder`](https://github.com/ai-Apps-coder)) -- Managing Partner & Chief Compliance Architect at **[Vantages Applied AI](https://github.com/vantages-ai)** ([`vantages.app`](https://vantages.app)).
 
-While this repository showcases the Android client-side implementation, the complete project—including the backend services, AI orchestration, and the premium web platform—is managed in a private monorepo. This separation allows me to share my mobile development skills while protecting the core intellectual property of the ecosystem.
-
-➡️ **To see my full profile and other projects, visit [github.com/ai-Apps-coder](https://github.com/ai-Apps-coder).**
-
-## ✨ Core Features
-
-*   **AI-Powered Story Generation:** Users can input a simple theme, and the app communicates with a backend service to generate a complete storyboard.
-*   **Step-by-Step Creation Flow:** A guided, user-friendly interface for creating and editing story scenes.
-*   **Video & SEO Package Generation:** The app orchestrates the creation of a final MP4 video and a package of YouTube-optimized SEO metadata (titles, descriptions, tags).
-*   **Secure Backend Communication:** All intensive AI tasks are handled by a secure Firebase Cloud Functions backend, which this client communicates with.
-
-## 🛠️ Technology Stack
-
-This project demonstrates proficiency in:
-
-*   **Mobile Development:** Native Android development with Kotlin and Jetpack Compose.
-*   **Asynchronous Programming:** Coroutines for managing background tasks and API calls.
-*   **Networking:** Retrofit (or similar) for communicating with a secure RESTful backend.
-*   **Architecture:** MVVM (Model-View-ViewModel) pattern for a clean and scalable codebase.
-*   **AI Integration:** Consuming APIs from a backend powered by Google's Gemini and other Vertex AI services.
+While this repository showcases the mobile client code, the full web studio and serverless AI orchestration architecture are showcased in [`ai-Apps-Studio/Montestory-Showcase`](https://github.com/ai-Apps-Studio/Montestory-Showcase).
 
 ---
 
-*This repository is for portfolio and demonstration purposes. It may not contain the latest production code or backend logic.*
+## Core Capabilities
+
+- **AI-Powered Story Generation:** Sends user story themes to the serverless Firebase Cloud Functions backend powered by Google Gemini and Vertex AI services.
+- **Guided Creation Flow:** Multi-screen navigation (`@react-navigation/native`) for creating, previewing, and managing generated story scenes.
+- **Shared Firebase Integration:** Connects to Firebase Auth and Cloud Functions endpoints configured via a local `google-services.json` (copy `google-services.json.example` for local builds; live credentials are never committed).
+
+---
+
+## Technology Stack
+
+- **Mobile Framework:** React Native (`0.74`) & Expo (`~51.0`)
+- **Language:** TypeScript (`App.mobile.tsx`, `src/`)
+- **Navigation:** React Navigation (`@react-navigation/native`, `@react-navigation/native-stack`)
+- **Backend & AI Client:** Firebase SDK (`firebase`) consuming Gemini & Vertex AI Cloud Functions endpoints
+
+---
+
+> *Portfolio Showcase Notice: This repository is a historical R&D showcase and is not actively maintained as a standalone production app. For current enterprise AI governance infrastructure (`VOS` & `Acta CMS`), visit [`https://vantages.app`](https://vantages.app) or [`https://github.com/vantages-ai`](https://github.com/vantages-ai).*
